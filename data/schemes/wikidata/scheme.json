@@ -34,6 +34,13 @@
    }
   },
   {
+   "id": "q393351",
+   "label": "aggregator",
+   "guidance": {
+    "includes": "Wikidata 类别 Q393351（条目的 instance of 取值）。"
+   }
+  },
+  {
    "id": "q132451509",
    "label": "AI agent",
    "guidance": {
@@ -143,6 +150,13 @@
    "label": "application-level package manager",
    "guidance": {
     "includes": "Wikidata 类别 Q98400282（条目的 instance of 取值）。"
+   }
+  },
+  {
+   "id": "q133797182",
+   "label": "art-sharing website",
+   "guidance": {
+    "includes": "Wikidata 类别 Q133797182（条目的 instance of 取值）。"
    }
   },
   {
@@ -1091,13 +1105,6 @@
    }
   },
   {
-   "id": "q1065594",
-   "label": "executable compression",
-   "guidance": {
-    "includes": "Wikidata 类别 Q1065594（条目的 instance of 取值）。"
-   }
-  },
-  {
    "id": "q5421696",
    "label": "expression-oriented programming language",
    "guidance": {
@@ -1231,6 +1238,13 @@
    }
   },
   {
+   "id": "q112702082",
+   "label": "foundation model",
+   "guidance": {
+    "includes": "Wikidata 类别 Q112702082（条目的 instance of 取值）。"
+   }
+  },
+  {
    "id": "q506883",
    "label": "free and open-source software",
    "guidance": {
@@ -1361,6 +1375,13 @@
    "label": "Go package",
    "guidance": {
     "includes": "Wikidata 类别 Q115300150（条目的 instance of 取值）。"
+   }
+  },
+  {
+   "id": "q1037852",
+   "label": "GoDaddy Domain gen",
+   "guidance": {
+    "includes": "Wikidata 类别 Q1037852（条目的 instance of 取值）。"
    }
   },
   {
@@ -1819,13 +1840,6 @@
    }
   },
   {
-   "id": "q139042004",
-   "label": "linter",
-   "guidance": {
-    "includes": "Wikidata 类别 Q139042004（条目的 instance of 取值）。"
-   }
-  },
-  {
    "id": "q131669",
    "label": "Linux distribution",
    "guidance": {
@@ -1858,6 +1872,13 @@
    "label": "long-term support release",
    "guidance": {
     "includes": "Wikidata 类别 Q15726348（条目的 instance of 取值）。"
+   }
+  },
+  {
+   "id": "q30589910",
+   "label": "low-code development platform",
+   "guidance": {
+    "includes": "Wikidata 类别 Q30589910（条目的 instance of 取值）。"
    }
   },
   {
@@ -2117,6 +2138,13 @@
    "label": "network utility",
    "guidance": {
     "includes": "Wikidata 类别 Q7001229（条目的 instance of 取值）。"
+   }
+  },
+  {
+   "id": "q28933155",
+   "label": "news aggregation website",
+   "guidance": {
+    "includes": "Wikidata 类别 Q28933155（条目的 instance of 取值）。"
    }
   },
   {
@@ -2491,6 +2519,13 @@
    }
   },
   {
+   "id": "q7226317",
+   "label": "polyfill",
+   "guidance": {
+    "includes": "Wikidata 类别 Q7226317（条目的 instance of 取值）。"
+   }
+  },
+  {
    "id": "q833766",
    "label": "port scanner",
    "guidance": {
@@ -2586,13 +2621,6 @@
    "label": "proxy server",
    "guidance": {
     "includes": "Wikidata 类别 Q11189（条目的 instance of 取值）。"
-   }
-  },
-  {
-   "id": "q1037852",
-   "label": "public-domain software",
-   "guidance": {
-    "includes": "Wikidata 类别 Q1037852（条目的 instance of 取值）。"
    }
   },
   {
@@ -2919,7 +2947,7 @@
   },
   {
    "id": "q2715623",
-   "label": "Social Network Concepts",
+   "label": "social network",
    "guidance": {
     "includes": "Wikidata 类别 Q2715623（条目的 instance of 取值）。"
    }
@@ -2929,6 +2957,13 @@
    "label": "social networking service",
    "guidance": {
     "includes": "Wikidata 类别 Q3220391（条目的 instance of 取值）。"
+   }
+  },
+  {
+   "id": "q3963243",
+   "label": "social news website",
+   "guidance": {
+    "includes": "Wikidata 类别 Q3963243（条目的 instance of 取值）。"
    }
   },
   {
@@ -3352,6 +3387,13 @@
    }
   },
   {
+   "id": "q122759350",
+   "label": "user-generated content platform",
+   "guidance": {
+    "includes": "Wikidata 类别 Q122759350（条目的 instance of 取值）。"
+   }
+  },
+  {
    "id": "q312466",
    "label": "utility software",
    "guidance": {
@@ -3682,6 +3724,6 @@
   }
  ],
  "created": "2012-10-29",
- "updated": "2026-11-10",
- "as_of": "2026-11-10"
+ "updated": "2026-12-01",
+ "as_of": "2026-12-01"
 }

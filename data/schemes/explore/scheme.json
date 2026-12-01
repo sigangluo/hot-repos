@@ -279,6 +279,13 @@
    }
   },
   {
+   "id": "made-in-hyderabad",
+   "label": "Made in Hyderabad",
+   "guidance": {
+    "includes": "Open source projects created in Hyderabad, India, or materially maintained by developers based there. Hyderabad is home to IIIT Hyderabad, IIT Hyderabad, the Swecha free software movement, and a growing community of independent maintainers. The list spans speech and vision research, Telugu language…"
+   }
+  },
+  {
    "id": "made-in-india",
    "label": "Made in India",
    "guidance": {
@@ -311,6 +318,13 @@
    "label": "Made in Italy",
    "guidance": {
     "includes": "Open source projects built in or receiving significant contributions from Italy :it:"
+   }
+  },
+  {
+   "id": "made-in-japan",
+   "label": "Made in Japan",
+   "guidance": {
+    "includes": "Open source projects built in or receiving significant contributions from Japan :jp:"
    }
   },
   {
@@ -567,6 +581,6 @@
   }
  ],
  "created": "2017-09-16",
- "updated": "2026-09-25",
- "as_of": "2026-11-10"
+ "updated": "2026-11-16",
+ "as_of": "2026-12-01"
 }

@@ -736,6 +736,11 @@
    "parent": "programming-languages.vinta-awesome-python"
   },
   {
+   "id": "programming-languages.vinta-awesome-python.game-development",
+   "label": "Game Development",
+   "parent": "programming-languages.vinta-awesome-python"
+  },
+  {
    "id": "programming-languages.vinta-awesome-python.implementations",
    "label": "Implementations",
    "parent": "programming-languages.vinta-awesome-python"
@@ -2603,23 +2608,28 @@
    }
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.audio-72",
-   "label": "🎵 Audio (72)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.audio-122",
+   "label": "🎵 Audio (122)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.backup-8",
-   "label": "💾 Backup (8)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.backup-12",
+   "label": "💾 Backup (12)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.browser-18",
-   "label": "🌐 Browser (18)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.blockchain-1",
+   "label": "⛓️ Blockchain (1)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.chat-27",
-   "label": "💬 Chat (27)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.browser-26",
+   "label": "🌐 Browser (26)",
+   "parent": "platforms.serhii-londar-open-source-mac-os-apps"
+  },
+  {
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.chat-34",
+   "label": "💬 Chat (34)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
@@ -2628,138 +2638,143 @@
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.database-20",
-   "label": "🗄️ Database (20)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.database-23",
+   "label": "🗄️ Database (23)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.development-62",
-   "label": "👨‍💻 Development (62)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.development-140",
+   "label": "👨‍💻 Development (140)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.downloader-11",
-   "label": "⬇️ Downloader (11)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.downloader-17",
+   "label": "⬇️ Downloader (17)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.editors-12",
-   "label": "📝 Editors (12)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.editors-26",
+   "label": "📝 Editors (26)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.finder-18",
-   "label": "🔍 Finder (18)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.finance-1",
+   "label": "💵 Finance (1)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.games-16",
-   "label": "🎮 Games (16)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.finder-31",
+   "label": "🔍 Finder (31)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.graphics-21",
-   "label": "🎨 Graphics (21)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.games-20",
+   "label": "🎮 Games (20)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.ide-16",
-   "label": "💻 IDE (16)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.graphics-26",
+   "label": "🎨 Graphics (26)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.images-23",
-   "label": "🖼️ Images (23)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.ide-19",
+   "label": "💻 IDE (19)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.keyboard-19",
-   "label": "⌨️ Keyboard (19)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.images-47",
+   "label": "🖼️ Images (47)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.mail-8",
-   "label": "📧 Mail (8)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.keyboard-25",
+   "label": "⌨️ Keyboard (25)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.menubar-177",
-   "label": "📊 Menubar (177)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.mail-14",
+   "label": "📧 Mail (14)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.music-21",
-   "label": "🎧 Music (21)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.menubar-338",
+   "label": "📊 Menubar (338)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.notes-26",
-   "label": "📔 Notes (26)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.music-37",
+   "label": "🎧 Music (37)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.other-27",
-   "label": "📦 Other (27)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.notes-45",
+   "label": "📔 Notes (45)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.player-10",
-   "label": "▶️ Player (10)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.other-29",
+   "label": "📦 Other (29)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.productivity-165",
-   "label": "⏱️ Productivity (165)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.player-20",
+   "label": "▶️ Player (20)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.screensaver-12",
-   "label": "🌙 Screensaver (12)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.productivity-302",
+   "label": "⏱️ Productivity (302)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.security-21",
-   "label": "🔒 Security (21)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.screensaver-13",
+   "label": "🌙 Screensaver (13)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.sharing-files-14",
-   "label": "📤 Sharing Files (14)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.security-36",
+   "label": "🔒 Security (36)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.streaming-3",
-   "label": "📡 Streaming (3)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.sharing-files-22",
+   "label": "📤 Sharing Files (22)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.system-49",
-   "label": "⚙️ System (49)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.streaming-6",
+   "label": "📡 Streaming (6)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.terminal-30",
-   "label": "📺 Terminal (30)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.system-96",
+   "label": "⚙️ System (96)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.utilities-235",
-   "label": "🛠️ Utilities (235)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.terminal-55",
+   "label": "📺 Terminal (55)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.vpn-proxy-11",
-   "label": "🔐 VPN & Proxy (11)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.utilities-416",
+   "label": "🛠️ Utilities (416)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.video-30",
-   "label": "🎬 Video (30)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.vpn-proxy-16",
+   "label": "🔐 VPN & Proxy (16)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "platforms.serhii-londar-open-source-mac-os-apps.window-management-28",
-   "label": "🪟 Window Management (28)",
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.video-64",
+   "label": "🎬 Video (64)",
+   "parent": "platforms.serhii-londar-open-source-mac-os-apps"
+  },
+  {
+   "id": "platforms.serhii-londar-open-source-mac-os-apps.window-management-44",
+   "label": "🪟 Window Management (44)",
    "parent": "platforms.serhii-londar-open-source-mac-os-apps"
   },
   {
@@ -5931,8 +5946,43 @@
    }
   },
   {
-   "id": "development-environment.unixorn-awesome-zsh-plugins.frameworks",
-   "label": "Frameworks",
+   "id": "development-environment.unixorn-awesome-zsh-plugins.alf",
+   "label": "alf",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.antidote",
+   "label": "antidote",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.ax-zsh",
+   "label": "ax-zsh",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.prezto",
+   "label": "prezto",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.sheldon",
+   "label": "sheldon",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.zgenom",
+   "label": "zgenom",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.zplug",
+   "label": "zplug",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.zsh-conf",
+   "label": "zsh-conf",
    "parent": "development-environment.unixorn-awesome-zsh-plugins"
   },
   {
@@ -5941,8 +5991,18 @@
    "parent": "development-environment.unixorn-awesome-zsh-plugins"
   },
   {
-   "id": "development-environment.unixorn-awesome-zsh-plugins.tutorials",
-   "label": "Tutorials",
+   "id": "development-environment.unixorn-awesome-zsh-plugins.generic-zsh",
+   "label": "Generic ZSH",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.zgen-2",
+   "label": "Zgen",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.zinit-n-zplugin",
+   "label": "Zinit (né zplugin)",
    "parent": "development-environment.unixorn-awesome-zsh-plugins"
   },
   {
@@ -5966,8 +6026,13 @@
    "parent": "development-environment.unixorn-awesome-zsh-plugins"
   },
   {
-   "id": "development-environment.unixorn-awesome-zsh-plugins.other-resources",
-   "label": "Other Resources",
+   "id": "development-environment.unixorn-awesome-zsh-plugins.zsh-tools",
+   "label": "ZSH Tools",
+   "parent": "development-environment.unixorn-awesome-zsh-plugins"
+  },
+  {
+   "id": "development-environment.unixorn-awesome-zsh-plugins.other-useful-lists",
+   "label": "Other Useful Lists",
    "parent": "development-environment.unixorn-awesome-zsh-plugins"
   },
   {
@@ -8088,5 +8153,5 @@
  ],
  "created": "2013-11-14",
  "updated": "2026-11-09",
- "as_of": "2026-11-10"
+ "as_of": "2026-12-01"
 }
