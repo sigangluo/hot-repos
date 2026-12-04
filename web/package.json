@@ -11,7 +11,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "echarts": "^6.1.0",
     "marked": "^18.1.3"
   },
