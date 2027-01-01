@@ -182,7 +182,7 @@
   },
   {
    "id": "q2293691",
-   "label": "Auto clicker",
+   "label": "auto clicker",
    "guidance": {
     "includes": "Wikidata 类别 Q2293691（条目的 instance of 取值）。"
    }
@@ -860,13 +860,6 @@
    }
   },
   {
-   "id": "q102440913",
-   "label": "digital As good",
-   "guidance": {
-    "includes": "Wikidata 类别 Q102440913（条目的 instance of 取值）。"
-   }
-  },
-  {
    "id": "q19307174",
    "label": "digital distribution platform",
    "guidance": {
@@ -878,6 +871,13 @@
    "label": "digital ink software",
    "guidance": {
     "includes": "Wikidata 类别 Q128247799（条目的 instance of 取值）。"
+   }
+  },
+  {
+   "id": "q102440913",
+   "label": "digital public good",
+   "guidance": {
+    "includes": "Wikidata 类别 Q102440913（条目的 instance of 取值）。"
    }
   },
   {
@@ -1375,13 +1375,6 @@
    "label": "Go package",
    "guidance": {
     "includes": "Wikidata 类别 Q115300150（条目的 instance of 取值）。"
-   }
-  },
-  {
-   "id": "q1037852",
-   "label": "GoDaddy Domain gen",
-   "guidance": {
-    "includes": "Wikidata 类别 Q1037852（条目的 instance of 取值）。"
    }
   },
   {
@@ -2624,6 +2617,13 @@
    }
   },
   {
+   "id": "q1037852",
+   "label": "public-domain software",
+   "guidance": {
+    "includes": "Wikidata 类别 Q1037852（条目的 instance of 取值）。"
+   }
+  },
+  {
    "id": "q2085381",
    "label": "publishing house",
    "guidance": {
@@ -3724,6 +3724,6 @@
   }
  ],
  "created": "2012-10-29",
- "updated": "2026-12-01",
- "as_of": "2026-12-01"
+ "updated": "2027-01-01",
+ "as_of": "2027-01-01"
 }

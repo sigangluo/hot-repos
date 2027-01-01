@@ -668,8 +668,18 @@
    "parent": "lang.vinta-awesome-python"
   },
   {
+   "id": "lang.vinta-awesome-python.mocking-and-test-data",
+   "label": "Mocking and Test Data",
+   "parent": "lang.vinta-awesome-python"
+  },
+  {
    "id": "lang.vinta-awesome-python.debugging-tools",
    "label": "Debugging Tools",
+   "parent": "lang.vinta-awesome-python"
+  },
+  {
+   "id": "lang.vinta-awesome-python.build-tools",
+   "label": "Build Tools",
    "parent": "lang.vinta-awesome-python"
   },
   {
@@ -750,6 +760,11 @@
   {
    "id": "lang.vinta-awesome-python.implementations",
    "label": "Implementations",
+   "parent": "lang.vinta-awesome-python"
+  },
+  {
+   "id": "lang.vinta-awesome-python.c-and-c-bindings",
+   "label": "C and C++ Bindings",
    "parent": "lang.vinta-awesome-python"
   },
   {
@@ -1034,6 +1049,11 @@
   {
    "id": "apps.jaywcjlove-awesome-mac.text-editors",
    "label": "Text Editors",
+   "parent": "apps.jaywcjlove-awesome-mac"
+  },
+  {
+   "id": "apps.jaywcjlove-awesome-mac.markdown-tools-al-https-github-com-bubuanabelas-awesome-markdown-tools",
+   "label": "Markdown Tools [![][AL]](https://github.com/BubuAnabelas/awesome-markdown#tools)",
    "parent": "apps.jaywcjlove-awesome-mac"
   },
   {
@@ -2575,6 +2595,11 @@
    "parent": "apps.dkhamsing-open-source-ios-apps"
   },
   {
+   "id": "apps.dkhamsing-open-source-ios-apps.photo",
+   "label": "Photo",
+   "parent": "apps.dkhamsing-open-source-ios-apps"
+  },
+  {
    "id": "apps.dkhamsing-open-source-ios-apps.video",
    "label": "Video",
    "parent": "apps.dkhamsing-open-source-ios-apps"
@@ -2643,8 +2668,8 @@
    }
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.audio-122",
-   "label": "🎵 Audio (122)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.audio-140",
+   "label": "🎵 Audio (140)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
@@ -2658,28 +2683,28 @@
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.browser-26",
-   "label": "🌐 Browser (26)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.browser-32",
+   "label": "🌐 Browser (32)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.chat-34",
-   "label": "💬 Chat (34)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.chat-30",
+   "label": "💬 Chat (30)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.cryptocurrency-6",
-   "label": "💰 Cryptocurrency (6)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.cryptocurrency-4",
+   "label": "💰 Cryptocurrency (4)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.database-23",
-   "label": "🗄️ Database (23)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.database-26",
+   "label": "🗄️ Database (26)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.development-140",
-   "label": "👨‍💻 Development (140)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.development-176",
+   "label": "👨‍💻 Development (176)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
@@ -2688,23 +2713,23 @@
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.editors-26",
-   "label": "📝 Editors (26)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.editors-27",
+   "label": "📝 Editors (27)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.finance-1",
-   "label": "💵 Finance (1)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.finance-4",
+   "label": "💵 Finance (4)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.finder-31",
-   "label": "🔍 Finder (31)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.finder-35",
+   "label": "🔍 Finder (35)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.games-20",
-   "label": "🎮 Games (20)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.games-22",
+   "label": "🎮 Games (22)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
@@ -2713,18 +2738,18 @@
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.ide-19",
-   "label": "💻 IDE (19)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.ide-17",
+   "label": "💻 IDE (17)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.images-47",
-   "label": "🖼️ Images (47)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.images-49",
+   "label": "🖼️ Images (49)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.keyboard-25",
-   "label": "⌨️ Keyboard (25)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.keyboard-26",
+   "label": "⌨️ Keyboard (26)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
@@ -2733,83 +2758,83 @@
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.menubar-338",
-   "label": "📊 Menubar (338)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.menubar-437",
+   "label": "📊 Menubar (437)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.music-37",
-   "label": "🎧 Music (37)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.music-41",
+   "label": "🎧 Music (41)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.notes-45",
-   "label": "📔 Notes (45)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.notes-51",
+   "label": "📔 Notes (51)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.other-29",
-   "label": "📦 Other (29)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.other-22",
+   "label": "📦 Other (22)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.player-20",
-   "label": "▶️ Player (20)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.player-23",
+   "label": "▶️ Player (23)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.productivity-302",
-   "label": "⏱️ Productivity (302)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.productivity-375",
+   "label": "⏱️ Productivity (375)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.screensaver-13",
-   "label": "🌙 Screensaver (13)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.screensaver-8",
+   "label": "🌙 Screensaver (8)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.security-36",
-   "label": "🔒 Security (36)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.security-44",
+   "label": "🔒 Security (44)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.sharing-files-22",
-   "label": "📤 Sharing Files (22)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.sharing-files-25",
+   "label": "📤 Sharing Files (25)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.streaming-6",
-   "label": "📡 Streaming (6)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.streaming-8",
+   "label": "📡 Streaming (8)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.system-96",
-   "label": "⚙️ System (96)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.system-113",
+   "label": "⚙️ System (113)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.terminal-55",
-   "label": "📺 Terminal (55)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.terminal-70",
+   "label": "📺 Terminal (70)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.utilities-416",
-   "label": "🛠️ Utilities (416)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.utilities-517",
+   "label": "🛠️ Utilities (517)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.vpn-proxy-16",
-   "label": "🔐 VPN & Proxy (16)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.vpn-proxy-21",
+   "label": "🔐 VPN & Proxy (21)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.video-64",
-   "label": "🎬 Video (64)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.video-68",
+   "label": "🎬 Video (68)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
-   "id": "apps.serhii-londar-open-source-mac-os-apps.window-management-44",
-   "label": "🪟 Window Management (44)",
+   "id": "apps.serhii-londar-open-source-mac-os-apps.window-management-48",
+   "label": "🪟 Window Management (48)",
    "parent": "apps.serhii-londar-open-source-mac-os-apps"
   },
   {
@@ -2851,18 +2876,18 @@
    }
   },
   {
-   "id": "cs.dovamir-awesome-design-patterns.programming-language-design-patterns",
-   "label": "Programming Language Design Patterns",
+   "id": "cs.dovamir-awesome-design-patterns.agent-design-patterns",
+   "label": "Agent Design Patterns",
+   "parent": "cs.dovamir-awesome-design-patterns"
+  },
+  {
+   "id": "cs.dovamir-awesome-design-patterns.llm-application-patterns",
+   "label": "LLM Application Patterns",
    "parent": "cs.dovamir-awesome-design-patterns"
   },
   {
    "id": "cs.dovamir-awesome-design-patterns.general-architecture",
    "label": "General Architecture",
-   "parent": "cs.dovamir-awesome-design-patterns"
-  },
-  {
-   "id": "cs.dovamir-awesome-design-patterns.front-end-development",
-   "label": "Front-End Development",
    "parent": "cs.dovamir-awesome-design-patterns"
   },
   {
@@ -3512,6 +3537,31 @@
    }
   },
   {
+   "id": "lang.sorrycc-awesome-javascript.package-managers",
+   "label": "Package Managers",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.component-management",
+   "label": "Component Management",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.loaders",
+   "label": "Loaders",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.transpilers",
+   "label": "Transpilers",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.bundlers",
+   "label": "Bundlers",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
    "id": "lang.sorrycc-awesome-javascript.minimizers",
    "label": "Minimizers",
    "parent": "lang.sorrycc-awesome-javascript"
@@ -3524,6 +3574,16 @@
   {
    "id": "lang.sorrycc-awesome-javascript.testing-frameworks",
    "label": "Testing Frameworks",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.assertions-and-test-utilities",
+   "label": "Assertions and Test Utilities",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.test-runners-and-browser-automation",
+   "label": "Test Runners and Browser Automation",
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
@@ -3547,6 +3607,16 @@
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
+   "id": "lang.sorrycc-awesome-javascript.generators",
+   "label": "Generators",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.game-engines",
+   "label": "Game Engines",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
    "id": "lang.sorrycc-awesome-javascript.data-visualization",
    "label": "Data Visualization",
    "parent": "lang.sorrycc-awesome-javascript"
@@ -3557,8 +3627,13 @@
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
-   "id": "lang.sorrycc-awesome-javascript.editors",
-   "label": "Editors",
+   "id": "lang.sorrycc-awesome-javascript.maps",
+   "label": "Maps",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.documentation",
+   "label": "Documentation",
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
@@ -3574,6 +3649,11 @@
   {
    "id": "lang.sorrycc-awesome-javascript.reactive-programming",
    "label": "Reactive Programming",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.data-structure",
+   "label": "Data Structure",
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
@@ -3597,8 +3677,33 @@
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
+   "id": "lang.sorrycc-awesome-javascript.web-worker",
+   "label": "Web Worker",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
    "id": "lang.sorrycc-awesome-javascript.api",
    "label": "API",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.sdk",
+   "label": "SDK",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.full-text-search",
+   "label": "Full Text Search",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.orm",
+   "label": "ORM",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.websockets",
+   "label": "WebSockets",
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
@@ -3607,13 +3712,13 @@
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
-   "id": "lang.sorrycc-awesome-javascript.web-worker",
-   "label": "Web Worker",
+   "id": "lang.sorrycc-awesome-javascript.editors",
+   "label": "Editors",
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
    "id": "lang.sorrycc-awesome-javascript.code-highlighting",
-   "label": "Code highlighting",
+   "label": "Code Highlighting",
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
@@ -3622,8 +3727,18 @@
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
+   "id": "lang.sorrycc-awesome-javascript.validation",
+   "label": "Validation",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
    "id": "lang.sorrycc-awesome-javascript.keyboard-wrappers",
    "label": "Keyboard Wrappers",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.gesture",
+   "label": "Gesture",
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
@@ -3657,18 +3772,18 @@
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
+   "id": "lang.sorrycc-awesome-javascript.table-grid",
+   "label": "Table/Grid",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.ui-frameworks",
+   "label": "UI Frameworks",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
    "id": "lang.sorrycc-awesome-javascript.boilerplates",
    "label": "Boilerplates",
-   "parent": "lang.sorrycc-awesome-javascript"
-  },
-  {
-   "id": "lang.sorrycc-awesome-javascript.gesture",
-   "label": "Gesture",
-   "parent": "lang.sorrycc-awesome-javascript"
-  },
-  {
-   "id": "lang.sorrycc-awesome-javascript.maps",
-   "label": "Maps",
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
@@ -3682,38 +3797,13 @@
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
-   "id": "lang.sorrycc-awesome-javascript.es6",
-   "label": "ES6",
-   "parent": "lang.sorrycc-awesome-javascript"
-  },
-  {
-   "id": "lang.sorrycc-awesome-javascript.generators",
-   "label": "Generators",
-   "parent": "lang.sorrycc-awesome-javascript"
-  },
-  {
-   "id": "lang.sorrycc-awesome-javascript.sdk",
-   "label": "SDK",
-   "parent": "lang.sorrycc-awesome-javascript"
-  },
-  {
-   "id": "lang.sorrycc-awesome-javascript.full-text-search",
-   "label": "Full Text Search",
-   "parent": "lang.sorrycc-awesome-javascript"
-  },
-  {
-   "id": "lang.sorrycc-awesome-javascript.orm",
-   "label": "ORM",
-   "parent": "lang.sorrycc-awesome-javascript"
-  },
-  {
-   "id": "lang.sorrycc-awesome-javascript.websockets",
-   "label": "WebSockets",
-   "parent": "lang.sorrycc-awesome-javascript"
-  },
-  {
    "id": "lang.sorrycc-awesome-javascript.misc",
    "label": "Misc",
+   "parent": "lang.sorrycc-awesome-javascript"
+  },
+  {
+   "id": "lang.sorrycc-awesome-javascript.es6",
+   "label": "ES6",
    "parent": "lang.sorrycc-awesome-javascript"
   },
   {
@@ -5742,6 +5832,11 @@
    "parent": "ai-ml.keon-awesome-nlp"
   },
   {
+   "id": "ai-ml.keon-awesome-nlp.archived-and-historical-libraries",
+   "label": "Archived and Historical Libraries",
+   "parent": "ai-ml.keon-awesome-nlp"
+  },
+  {
    "id": "ai-ml.keon-awesome-nlp.annotation-tools",
    "label": "Annotation Tools",
    "parent": "ai-ml.keon-awesome-nlp"
@@ -5774,6 +5869,11 @@
   {
    "id": "ai-ml.keon-awesome-nlp.evaluation-and-benchmarks",
    "label": "Evaluation and Benchmarks",
+   "parent": "ai-ml.keon-awesome-nlp"
+  },
+  {
+   "id": "ai-ml.keon-awesome-nlp.factuality-hallucination-calibration",
+   "label": "Factuality, Hallucination, Calibration",
    "parent": "ai-ml.keon-awesome-nlp"
   },
   {
@@ -6750,6 +6850,11 @@
    "parent": "finance.paperswithbacktest-awesome-systematic-trading"
   },
   {
+   "id": "finance.paperswithbacktest-awesome-systematic-trading.analytics",
+   "label": "Analytics",
+   "parent": "finance.paperswithbacktest-awesome-systematic-trading"
+  },
+  {
    "id": "finance.paperswithbacktest-awesome-systematic-trading.broker-apis",
    "label": "Broker APIs",
    "parent": "finance.paperswithbacktest-awesome-systematic-trading"
@@ -6976,88 +7081,13 @@
    "parent": "backend.mfornos-awesome-microservices"
   },
   {
-   "id": "backend.mfornos-awesome-microservices.c-2",
-   "label": "C++",
+   "id": "backend.mfornos-awesome-microservices.service-toolkits",
+   "label": "Service Toolkits",
    "parent": "backend.mfornos-awesome-microservices"
   },
   {
-   "id": "backend.mfornos-awesome-microservices.go",
-   "label": "Go",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.java-vm",
-   "label": "Java VM",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.node-js",
-   "label": "Node.js",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.python",
-   "label": "Python",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.api-gateways-edge-services",
-   "label": "API Gateways / Edge Services",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.configuration-discovery",
-   "label": "Configuration & Discovery",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.workflow-orchestration",
-   "label": "Workflow Orchestration",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.elasticity",
-   "label": "Elasticity",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.job-schedulers-workload-automation",
-   "label": "Job Schedulers / Workload Automation",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.logging",
-   "label": "Logging",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.messaging",
-   "label": "Messaging",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.security",
-   "label": "Security",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.serialization",
-   "label": "Serialization",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.storage",
-   "label": "Storage",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.rest",
-   "label": "REST",
-   "parent": "backend.mfornos-awesome-microservices"
-  },
-  {
-   "id": "backend.mfornos-awesome-microservices.articles-papers",
-   "label": "Articles & Papers",
+   "id": "backend.mfornos-awesome-microservices.capabilities",
+   "label": "Capabilities",
    "parent": "backend.mfornos-awesome-microservices"
   },
   {
@@ -8181,5 +8211,5 @@
  ],
  "created": "2013-11-14",
  "updated": "2026-11-09",
- "as_of": "2026-12-01"
+ "as_of": "2027-01-01"
 }
